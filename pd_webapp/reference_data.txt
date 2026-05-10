@@ -1,0 +1,130 @@
+Patient Report: Parkinson’s UPDRS Progression Prediction
+What this report means
+
+This report summarizes your predicted Parkinson’s disease symptom severity using the UPDRS (Unified Parkinson’s Disease Rating Scale).
+
+The UPDRS is divided into 4 parts. Each part measures a different aspect of Parkinson’s symptoms.
+A higher score means more severe symptoms. A lower score means milder symptoms.
+
+Important: UPDRS does not directly diagnose Parkinson’s. It is used to measure symptom severity and progression over time.
+
+Your Results Summary (Predicted)
+UPDRS Part I – Non-Motor Symptoms
+
+(Mood, sleep, fatigue, thinking, anxiety, depression, hallucinations, pain, etc.)
+
+| Score Range | Severity Level | What it usually means for you                                             |
+| ----------- | -------------- | ------------------------------------------------------------------------- |
+| 0 – 10      | **Mild**       | Symptoms are minor. Most people function normally.                        |
+| 11 – 21     | **Moderate**   | Symptoms are noticeable and may affect sleep, mood, or daily comfort.     |
+| 22+         | **Severe**     | Symptoms strongly affect quality of life and may require medical support. |
+
+UPDRS Part II – Daily Living Motor Activities
+
+(Walking, dressing, eating, hygiene, handwriting, getting up, speaking, tremor impact)
+
+| Score Range | Severity Level | What it usually means for you                                                  |
+| ----------- | -------------- | ------------------------------------------------------------------------------ |
+| 0 – 12      | **Mild**       | Mostly independent. Daily activities are still manageable.                     |
+| 13 – 29     | **Moderate**   | Activities may become slower and harder. Some tasks may require help.          |
+| 30+         | **Severe**     | Many daily tasks may require assistance. Independence decreases significantly. |
+| Score Range | Severity Level | What it usually means for you                                                  |
+| ----------- | -------------- | ------------------------------------------------------------------------------ |
+| 0 – 12      | **Mild**       | Mostly independent. Daily activities are still manageable.                     |
+| 13 – 29     | **Moderate**   | Activities may become slower and harder. Some tasks may require help.          |
+| 30+         | **Severe**     | Many daily tasks may require assistance. Independence decreases significantly. |
+
+This section is the best indicator of real-life independence.
+
+UPDRS Part III – Motor Examination (Clinician Exam)
+
+(Rigidity, slowness, tremor, posture, balance, gait, coordination)
+| Score Range | Severity Level | What it usually means for you                                                     |
+| ----------- | -------------- | --------------------------------------------------------------------------------- |
+| 0 – 32      | **Mild**       | Motor symptoms exist but are mild. Most people can still move independently.      |
+| 33 – 58     | **Moderate**   | Symptoms clearly affect walking, balance, and movement speed. Falls may increase. |
+| 59+         | **Severe**     | Movement becomes highly limited. Assistance may be needed for walking and safety. |
+
+This score reflects physical motor impairment most strongly.
+UPDRS Part IV – Treatment Complications
+
+(Medication side effects such as dyskinesia and “OFF” periods)
+| Score Range | Severity Level | What it usually means for you                                               |
+| ----------- | -------------- | --------------------------------------------------------------------------- |
+| 0 – 4       | **Mild**       | Medication side effects are minimal or rare.                                |
+| 5 – 12      | **Moderate**   | OFF periods or involuntary movements happen and affect daily life.          |
+| 13+         | **Severe**     | Treatment complications significantly affect quality of life and stability. |
+
+This part does not measure Parkinson’s itself, but medication-related problems.
+
+Understanding Independence and Dependency
+When is someone still “functionally independent”?
+
+Most patients remain largely independent when:
+
+UPDRS Part II is in the mild range (0–12)
+Motor symptoms are manageable and daily tasks can be done without regular help.
+When does dependency usually start increasing?
+
+Dependency becomes more likely when:
+
+UPDRS Part II enters the severe range (30+)
+Walking, dressing, hygiene, eating, and getting up become difficult without assistance.
+When is severe disability more common?
+
+Severe disability is more likely when:
+
+UPDRS Part III reaches severe range (59+)
+Balance and walking become unsafe without help.
+Progression Speed (How Fast Symptoms Are Worsening)
+
+Your predicted UPDRS values across visits can show whether symptoms are progressing slowly or quickly.
+
+Typical progression benchmark (per year)
+
+Research suggests the following average yearly increases are common in early Parkinson’s:
+
+UPDRS Part I: ~ +1 point/year
+UPDRS Part II: ~ +1 point/year
+UPDRS Part III: ~ +2–3 points/year
+Progression Speed Categories (App-Friendly)
+UPDRS Part III (Motor Progression)
+
+| Predicted Change per Year | Progression Speed | Meaning                                                                   |
+| ------------------------- | ----------------- | ------------------------------------------------------------------------- |
+| 0 to +2                   | **Slow**          | Symptoms are stable or progressing slowly.                                |
+| +2 to +5                  | **Moderate**      | Symptoms are worsening at an expected clinical pace.                      |
+| +5 or more                | **Fast**          | Symptoms are worsening quickly and should be discussed with a specialist. |
+
+A rise of about 5 points per year in UPDRS Part III is often considered a clinically meaningful worsening.
+
+What You Should Pay Most Attention To
+If UPDRS Part II is increasing:
+
+This suggests increasing difficulty with daily living tasks and reduced independence.
+
+If UPDRS Part III is increasing:
+
+This suggests worsening of movement and physical motor symptoms, including balance and walking issues.
+
+If UPDRS Part IV is increasing:
+
+This suggests worsening medication complications, such as OFF time or involuntary movements.
+
+Suggested Patient-Friendly Interpretation
+Mild Stage Pattern
+Mostly independent
+Symptoms noticeable but manageable
+May only need minor adjustments in lifestyle
+Moderate Stage Pattern
+Symptoms affect daily routine
+Slower movement and increased fatigue
+May need help with some tasks
+Severe Stage Pattern
+Daily activities become difficult
+High fall risk, walking limitations
+Regular assistance may be required
+Important Notes
+UPDRS scores are influenced by medication timing (ON/OFF state).
+A single score is less meaningful than a trend across multiple visits.
+This report supports monitoring but does not replace clinical diagnosis.

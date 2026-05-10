@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+
+# Data files
+data/
+sample_data/
+*.csv
+!sample_data/sample_patient.csv
+
+# Artifacts
+artifacts/
+*.pkl
+*.json
+!artifacts/placeholder.txt
+
+# Streamlit
+.streamlit/

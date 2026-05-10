@@ -1,0 +1,8 @@
+- `[x]` Install `shap` library and update `requirements.txt`
+- `[x]` Modify `predict.py` to add `get_feature_importances` using SHAP
+- `[x]` Modify `app.py` to add Patient Dashboard UI
+- `[x]` Implement Patient selection (parsing `visit_id`)
+- `[x]` Implement Longitudinal Plotly graph with future extrapolation
+- `[x]` Implement SHAP visualization (Explainable AI)
+- `[x]` Implement Radar/Gauge charts for patient overview
+- `[x]` Verify changes and test functionality
