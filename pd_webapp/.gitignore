@@ -11,11 +11,10 @@ sample_data/
 *.csv
 !sample_data/sample_patient.csv
 
-# Artifacts
-artifacts/
-*.pkl
-*.json
-!artifacts/placeholder.txt
+# Artifacts (these MUST be tracked for Streamlit Cloud to work)
+# artifacts/
+# *.pkl
+# *.json
 
 # Streamlit
 .streamlit/
