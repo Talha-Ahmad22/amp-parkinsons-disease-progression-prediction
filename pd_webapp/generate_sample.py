@@ -13,48 +13,62 @@ def generate_sample():
     with open(FEATURE_COLS_FILE, "r") as f:
         feature_columns = json.load(f)
         
-    print(f"Generating sample patient data with {len(feature_columns)} features...")
-    
-    # Create 3 sample patients with realistic random values
-    # Based on notebook, features are log1p transformed NPX or PeptideAbundance, 
-    # which generally range from 8 to 15.
+    print(f"Generating comprehensive demo data with {len(feature_columns)} features...")
     
     np.random.seed(42)
     sample_data = []
     
-    for i in range(3):
-        patient = {}
-        for col in feature_columns:
-            # Generate random realistic value for the feature
-            patient[col] = np.random.normal(loc=11.0, scale=1.5)
-            
-        # Also include visit_id for identification (not used by model but good for CSV)
-        patient['visit_id'] = f"patient_999_month_{i*6}"
-        sample_data.append(patient)
+    # Generate 3 different patients to show dashboard selection
+    patients = ['patient_101', 'patient_102', 'patient_103']
+    months = [0, 6, 12, 24, 36, 48]
+    
+    for p_id in patients:
+        # Give each patient a base profile
+        base_profile = {col: np.random.normal(loc=11.0, scale=1.5) for col in feature_columns}
         
+        # Give each patient a unique "drift" rate for each protein to simulate disease progression
+        drifts = {col: np.random.normal(loc=0.01, scale=0.02) for col in feature_columns}
+        
+        for m in months:
+            patient_visit = {}
+            patient_visit['visit_id'] = f"{p_id}_month_{m}"
+            patient_visit['patient_id'] = p_id
+            
+            for col in feature_columns:
+                # Value = base + drift*month + some noise
+                val = base_profile[col] + (drifts[col] * m) + np.random.normal(loc=0, scale=0.2)
+                patient_visit[col] = val
+                
+            sample_data.append(patient_visit)
+            
     df = pd.DataFrame(sample_data)
     
-    # Move visit_id to front
-    cols = ['visit_id'] + [c for c in df.columns if c != 'visit_id']
+    # 1. Base Data
+    cols = ['visit_id', 'patient_id'] + [c for c in df.columns if c not in ['visit_id', 'patient_id']]
     df = df[cols]
-    
     output_path = os.path.join(SAMPLE_DATA_DIR, "sample_patient.csv")
     df.to_csv(output_path, index=False)
     print(f"Successfully generated {output_path}")
 
-    # Generate a robust sample with extra features
+    # 2. Robust Demo Data (Extra + Missing Features)
+    df_robust = df.copy()
+    
+    # Add Extra Features
     extra_features = ["Heart_Rate", "Blood_Pressure_Sys", "Blood_Pressure_Dia", "Cholesterol", "BMI", "Unrelated_Protein_XYZ"]
-    df_extra = df.copy()
     for extra in extra_features:
-        df_extra[extra] = np.random.normal(loc=50.0, scale=10.0, size=len(df_extra))
+        df_robust[extra] = np.random.normal(loc=50.0, scale=10.0, size=len(df_robust))
+        
+    # Drop some required features to simulate missing data (imputation needed)
+    cols_to_drop = np.random.choice(feature_columns, size=3, replace=False)
+    df_robust = df_robust.drop(columns=cols_to_drop)
     
-    # Shuffle columns a bit to simulate messy data (keeping visit_id first)
-    cols_extra = ['visit_id'] + list(np.random.permutation([c for c in df_extra.columns if c != 'visit_id']))
-    df_extra = df_extra[cols_extra]
+    # Shuffle columns
+    robust_cols = ['visit_id', 'patient_id'] + list(np.random.permutation([c for c in df_robust.columns if c not in ['visit_id', 'patient_id']]))
+    df_robust = df_robust[robust_cols]
     
-    extra_output_path = os.path.join(SAMPLE_DATA_DIR, "sample_patient_with_extra_features.csv")
-    df_extra.to_csv(extra_output_path, index=False)
-    print(f"Successfully generated {extra_output_path} (for robust feature testing)")
+    robust_output_path = os.path.join(SAMPLE_DATA_DIR, "comprehensive_demo_data.csv")
+    df_robust.to_csv(robust_output_path, index=False)
+    print(f"Successfully generated {robust_output_path} (Contains multiple patients, longitudinal data, extra columns, and missing columns for full demo)")
 
 if __name__ == "__main__":
     generate_sample()
